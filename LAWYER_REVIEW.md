@@ -91,3 +91,30 @@ Search the pages for `[`. Besides the operator details (`[Company name Kft.]`, `
     - **Keeping deleted requests.** A request the recipient deleted is kept (hidden from them) so the sender can't simply start a new one; it's deleted with the usual rules (2 years idle, or account deletion). Is that proportionate, or should a deleted request be erased and the sender blocked from re-contacting in another way?
     - **Terms of use.** Should the terms (acceptable use) mention unsolicited messages and the daily limit explicitly?
     - **Notifications now include reviews** (the app shows them only while it's open, as before for messages and offers).
+19. **Events: organising, answering and inviting, the "Official" badge, reminders and calendar.** Users can post car events (meets, Cars & Coffee, track days, shows, cruises) of three kinds:
+    - **Public:** all signed-in users see it.
+    - **Invite-only:** only the organiser and the people they invite, by username or by a shareable link, see it; nobody else can find it, its guests or its cover photo.
+    - **Official:** one of our moderators approves the listing first, and it then shows an "Official" badge.
+
+    How it works:
+    - Others answer **Going** or **Interested**; invite-only guests can also say **Can't go**.
+    - **Who sees the names.** Public and Official events: everyone sees only the counts, and only the organiser sees who answered (the app says so next to the buttons). Invite-only events: all guests see each other's names, photos and answers.
+    - **Moderation.** Moderators approve or reject Official events (a reason is required for a rejection and shown to the organiser) and pick up to 3 featured events. Editing an approved Official event's content sends it back for approval; a new date, time or venue applies at once and is logged for the moderators (kept 6 months).
+    - **Reports.** Events can be reported. A `remove_event` decision hides the event from everyone, guests included, and it is deleted 6 months later, as for listings. Moderators can read an invite-only event only while an open report names it.
+    - **Retention.** Events are deleted 12 months after they end, invite-only ones 90 days after. Who answered and who was invited is deleted 90 days after the event; only the counts remain.
+    - **Account deletion.** The user's events and answers go with the account, except events named in an open report (held hidden until it closes, at most 6 months).
+    - **Limits:** 5 new events per 24 hours, 20 upcoming per organiser, 100 invitations by username per 24 hours, 500 guests per invite-only event.
+    - **Reminders** at 18:00 the evening before are scheduled on the phone (no push), so they can show out-of-date details; the app and the terms say to check the event.
+    - **Add to calendar** opens iOS's own New Event form. On iOS 17+ the app gets no calendar access at all; on older iOS, iOS asks for access first.
+
+    The privacy policies (sections 2, 3, 4, 5 and 6) and the terms (sections 2, 7, 8 and 9, and a new section **6/A**, numbered so that the sections the app quotes, §3, §8 and §10, keep their numbers) now cover this. Please confirm:
+    - **Liability behind the "Official" badge.** The terms say the badge only means we approved the listing, not that we run, sponsor or guarantee the event or checked permits, and section 9 excludes liability for how user events are run. Is that enough, given that we choose to approve and feature them? Does approving make us more than a hosting provider for that event (DSA Art. 6(3), the "average consumer" test for marketplaces)? Should the badge be named differently?
+    - **Illegal events.** The terms ban street racing and other events that break traffic law. Is the list right, and do we need anything more (for example a duty to report known illegal events to the police)?
+    - **Paid events by businesses.** Organisers who run events as a business must use a Business account, so their trader information is shown. We don't sell tickets. Does DSA Art. 30 apply to an event listing that sells nothing through the app, and what consumer information must a business organiser give (ticket sales are a service: the 14-day withdrawal right has an exception for leisure services on a specific date, Govt. Decree 45/2014, §29(1)(l))?
+    - **16–17-year-olds at meet-ups.** The terms require 16+ and parental consent under 18 to buy or sell. Do we need a similar rule, or a warning, for attending events, especially track days and evening meets? Should under-18 users be kept out of 18+ events, and do organisers need a way to mark them?
+    - **Showing names to guests.** For invite-only events we rely on performance of a contract (the user joins an event whose guests see each other). The event screen says so next to the answer buttons ("Everyone invited sees your name and answer"), but opening an invite link joins straight away, before the guest sees that line. Is that the right basis, or is consent needed, and should joining by link ask first? When an organiser switches a Public event to invite-only, people who had answered become guests who see each other's names: the app warns the organiser, but not the guests. Is that acceptable?
+    - **Retention periods.** 12 months for past events, 90 days for invite-only ones and for guest names, 6 months for removed events and logged changes: are these proportionate?
+    - **The invite link can be forwarded**, and anyone who opens it joins. The organiser sees everyone who joined and can remove them and reset the link; the terms say so. Is that enough?
+    - **Reminders and the calendar** stay on the phone and nothing is sent to us. Is the description in section 2 accurate and sufficient?
+
+    Both documents are still drafts, so no in-app notice is needed. If they take effect before this is published, a `legal_updates` row is needed at least 15 days ahead (terms §10).
